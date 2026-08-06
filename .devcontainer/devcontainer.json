@@ -1,0 +1,7 @@
+{
+  "name": "Python with Anaconda",
+  "image": "mcr.microsoft.com/devcontainers/python:3",
+  "features": {
+    "ghcr.io/devcontainers/features/anaconda:1": {}
+  }
+}
